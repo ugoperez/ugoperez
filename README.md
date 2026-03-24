@@ -9,7 +9,7 @@ I am especially interested in **cybersecurity** and I am starting to build a str
 - 🌱 I am learning: HTML, CSS, JavaScript and SQL
 - 🔐 Interested in: Cybersecurity, system administration and network technologies
 - 🌍 Open to: Erasmus exchange opportunities and international collaborations
-- 📫 How to reach me: [ugomanuel05@gmail.com](mailto:ugomanuel05@gmail.com)
+- 📫 How to reach me: [ugoexample@gmail.com](mailto:ugoexample@gmail.com)
 - 🔗 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ugo-p%C3%A9rez-ruiz-27ba8a3b9/)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ugo-p%C3%A9rez-ruiz-27ba8a3b9/)
