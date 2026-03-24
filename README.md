@@ -18,7 +18,7 @@ I am especially interested in **cybersecurity** and I am starting to build a str
 **Languages & Markup:** HTML, CSS, JavaScript, SQL  
 **Areas of interest:** Cybersecurity, system administration, networks  
 **Tools:** Git, GitHub, VS Code (and other tools I use in class)  
-**Languages (spoken):** Spanish (native), English (B1–B2)
+**Languages (spoken):** Spanish (native), English (Intermediate)
 
 ---
 
